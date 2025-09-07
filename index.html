@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MealSnap Coach</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>MealSnap Coach</h1>
+    </header>
+    <main>
+      <section class="add-meal">
+        <h2>Agregar comida</h2>
+        <!-- Campo para tomar o seleccionar una foto -->
+        <input
+          type="file"
+          id="photo-input"
+          accept="image/*"
+          capture="environment"
+        />
+        <!-- Selección del tipo de comida -->
+        <select id="meal-type">
+          <option value="Desayuno">Desayuno</option>
+          <option value="Comida">Comida</option>
+          <option value="Cena">Cena</option>
+          <option value="Snack">Snack</option>
+        </select>
+        <!-- Nota opcional -->
+        <textarea
+          id="meal-note"
+          placeholder="Nota (opcional)"
+        ></textarea>
+        <button id="save-meal">Guardar comida</button>
+      </section>
+      <section class="export">
+        <h2>Exportar día</h2>
+        <input type="date" id="export-date" />
+        <button id="export-day">Exportar día</button>
+      </section>
+      <section class="meal-list">
+        <h2>Comidas registradas</h2>
+        <div id="meals-container"></div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
